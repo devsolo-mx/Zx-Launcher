@@ -1,4 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <solid android:color="#121212" />
-</shape>
+<!-- ZX Pro background: black with two soft red glows -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape android:shape="rectangle"><solid android:color="#050205" /></shape></item>
+    <item><shape android:shape="rectangle">
+        <gradient android:type="radial" android:centerX="0.5" android:centerY="0.0"
+            android:gradientRadius="120%p" android:startColor="#66FF2D2D" android:endColor="#00000000" />
+    </shape></item>
+    <item><shape android:shape="rectangle">
+        <gradient android:type="radial" android:centerX="1.0" android:centerY="1.0"
+            android:gradientRadius="80%p" android:startColor="#33B71C1C" android:endColor="#00000000" />
+    </shape></item>
+</layer-list>

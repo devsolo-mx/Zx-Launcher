@@ -1,14 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Header bar — near-opaque obsidian with hairline bottom stroke. -->
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item>
-        <shape android:shape="rectangle">
-            <solid android:color="#F20D0D10" />
-        </shape>
-    </item>
-    <item android:gravity="bottom" android:height="1dp">
-        <shape android:shape="rectangle">
-            <solid android:color="#1FFFFFFF" />
-        </shape>
-    </item>
+    <item><shape android:shape="rectangle"><solid android:color="#E6050205" /></shape></item>
+    <item android:gravity="bottom" android:height="1dp"><shape android:shape="rectangle"><solid android:color="#2EFF5A5A" /></shape></item>
 </layer-list>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zx_accent">#FF3B3B</color>
+    <color name="zx_accent_deep">#C62828</color>
+    <color name="zx_bg">#050205</color>
+    <color name="zx_glass">#1AFFFFFF</color>
+    <color name="zx_glass_stroke">#38FFFFFF</color>
+</resources>
