@@ -108,7 +108,7 @@ public final class FirebaseSyncManager {
             String res = ctx.getString(R.string.firebase_database_url);
             if (res != null && res.startsWith("https://")) return res;
         } catch (Throwable ignored) {}
-        return "https://cs-launcher-v3-default-rtdb.asia-southeast1.firebasedatabase.app";
+        return "https://zx-launcher-plus-local-default-rtdb.firebaseio.com";
     }
 
     public static boolean isConfigured(Context ctx) {
